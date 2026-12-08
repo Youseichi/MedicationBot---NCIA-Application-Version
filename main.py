@@ -360,7 +360,7 @@ else:
 
 
 # Créer une variable pour le salon où seront envoyés les rappels (pas de guillemets car c'est un entier (int))
-salon_id = 1543608380420137111
+salon_id = 000
 
 
 # FONCTIONS NORMALES
@@ -401,18 +401,9 @@ def verifier_rappels():
 
 # Créer le pool de messages aléatoires à afficher après les mentions
 messages = [
-    "Take your meds or I'll take your heads !",
-    "Did you take your meds yet ? DID YOU REALLY ?",
-    "Meds time ! Take them with water rather than soda !",
-    "It's medication time ! Don't forget to click the button when you're done !",
-    "FREEZE ! It's meds time !",
-    "I know APs suck but you should take them regardless !",
-    "Hey ! Don't forget to take your meds !",
-    "Meds are bitter but taking them is better !",
-    "Quick ! Meds ! HURRY !",
-    "Meds time, meds time !",
-    "Remember : if you take your meds, you get a cookie !",
-    "Medication time ! Don't forget !",
+    "Message 1",
+    "Message 2",
+    "Message 3"
 ]
 
 # Définir une fonction qui prend un message aléatoire parmi la liste messages, puis stocker le message choisi
