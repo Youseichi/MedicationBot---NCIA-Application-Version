@@ -1,0 +1,8 @@
+.env
+.git
+.gitignore
+historique.json
+main_old.py
+medication_bot.db
+__pycache__
+*.pyc

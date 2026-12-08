@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+venv/
+.env
+
+# historique.json
+historique.json
+
+# historique SQLite
+medication_bot.db
+test_medication_bot.db
+
+# tests
+test_sql.py
+test.py
+test_fonctions.py
+
+

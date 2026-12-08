@@ -1,0 +1,10 @@
+services:
+  medication-bot:
+    image: medication-bot
+    build: .
+    pull_policy: never
+    env_file:
+      - .env
+    volumes:
+      - ./medication_bot.db:/app/medication_bot.db
+    restart: unless-stopped
